@@ -36,3 +36,11 @@ describe('toggle all', function () {
     });
 });
 ```
+
+<br>
+
+En ouvrant le fichier `SpecRunner.html`, on aura un aperçu comme ceci lorsque les tests réussissent : 
+
+<br>
+
+![screenshot of when tests succeed](https://github.com/RaynaFaye/ToDo-Test-Project8/blob/master/screenshot2.png)
