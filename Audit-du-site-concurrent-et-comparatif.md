@@ -45,4 +45,4 @@ Les temps de chargement sont ralentis, pour les raisons suivantes :
 * Utiliser un outil de compression pour minifier nos fichiers lors d’une mise en ligne.
 * Garder un minimum de publicités pour ne pas impacter le temps de chargement.
 * Ne pas surcharger les éléments du DOM.
-* Ne pas faire trop de requêtes vers d’autres sites.
+* Limiter les requêtes vers d’autres sites.
