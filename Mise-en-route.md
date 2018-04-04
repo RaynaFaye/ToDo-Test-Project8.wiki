@@ -10,4 +10,4 @@ Celui-ci vient avec le _**npm package manager**_, qui est le logiciel utilisé p
 
 Cette commande installera tous les fichiers Jasmine nécessaires pour les tests et le package JSON nécessaire au bon fonctionnement de l’application. 
 
-Pour lancer l’application, il suffit d’ouvrir le fichier _**index.html**_ dans votre navigateur.
+Pour lancer l’application, il suffit d’ouvrir le fichier `index.html` dans votre navigateur.
