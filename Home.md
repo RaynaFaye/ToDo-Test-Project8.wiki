@@ -3,7 +3,7 @@
 Vous trouverez toutes les informations aux pages suivantes
 * [Aperçu du projet](https://github.com/RaynaFaye/ToDo-Test-Project8/wiki/Aper%C3%A7u-du-projet)
 * [Technologies utilisées](https://github.com/RaynaFaye/ToDo-Test-Project8/wiki/Technologies-utilis%C3%A9es)
-* [Détails du code](https://github.com/RaynaFaye/ToDo-Test-Project8/wiki/Technologies-utilis%C3%A9es)
+* [Détails du code](https://github.com/RaynaFaye/ToDo-Test-Project8/wiki/D%C3%A9tails-du-code)
   * [App.js](https://github.com/RaynaFaye/ToDo-Test-Project8/wiki/App.js)
   * [Helpers.js](https://github.com/RaynaFaye/ToDo-Test-Project8/wiki/Helpers.js)
   * [Store.js](https://github.com/RaynaFaye/ToDo-Test-Project8/wiki/Store.js)
