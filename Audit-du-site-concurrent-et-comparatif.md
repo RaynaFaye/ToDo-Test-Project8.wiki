@@ -9,11 +9,16 @@
 | Responsive |                                   | Oui | Non |
 | Poids de la Page |                             | 29ko | 1090ko |
 
+
+<br>
+
 ## Points Forts du concurrent :
 
 * Un visuel accrocheur dès la page d’accueil
 * Une partie de l’application permet de planifier des taches pour demain ou plus tard
 * Une to-do list bien catégorisée
+
+<br>
 
 ## Points sensibles : 
 
@@ -30,12 +35,16 @@ Les temps de chargement sont ralentis, pour les raisons suivantes :
 * La publicité qui va charger et qui peut ralentir la page au chargement. Si elle change pendant que la page est ouverte, cela peut ralentir l’action d’ajouter ou supprimer des taches.
 * L’ajout ou la suppression de tâches qui met **155 ms**. En comparaison notre site met moins de **20ms** pour effectuer ces taches.
 
+<br>
+
 ## Pistes d’améliorations du site concurrent :
 
 * Meilleures utilisations des balises html pour l’accessibilité et le SEO
 * Modification du format des 12 images en format SVG, pour diminuer le temps de chargement. Ou compression des images.
 * Minifier la taille des fichiers JavaScript
 * Utilisation du JavaScript exclusivement dans des fichiers externes et les placer en fin de page et non les appeler avec onclick dans la balises html.
+
+<br>
 
 ## En vue d’un éventuel scaling de notre site :
 
