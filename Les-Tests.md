@@ -7,7 +7,7 @@ Pour voir le fonctionnement des tests, il suffit d’ouvrir le fichier `SpecRunn
 Ces différents tests permettent de vérifier la bonne utilisation du programme, et de contrôler le bon fonctionnement de l’application par la suite en cas de modification.
 
 <br><br>
-Exemple de tests qui vérifie que toutes les tâches sont basculés comme complétées ou non :
+Exemple de tests qui vérifie que toutes les tâches sont basculées comme complétées ou non :
 
 <br>
 
