@@ -6,7 +6,7 @@
 
 [Technologies utilisées](https://github.com/RaynaFaye/ToDo-Test-Project8/wiki/Technologies-utilis%C3%A9es)
 
-[Détails du code](https://github.com/RaynaFaye/ToDo-Test-Project8/wiki/Technologies-utilis%C3%A9es)
+[Détails du code](https://github.com/RaynaFaye/ToDo-Test-Project8/wiki/D%C3%A9tails-du-code)
 
 
   * [App.js](https://github.com/RaynaFaye/ToDo-Test-Project8/wiki/App.js)
