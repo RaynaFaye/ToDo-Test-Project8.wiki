@@ -1,13 +1,13 @@
 ## Données techniques :
-| Critères | Sous-critères | Notre Site | Site concurrent|
-| -------- | ------------- | :--------: | :------------: |
+| Critères | Description | Notre Site | Site concurrent|
+| -------- | ----------- | :--------: | :------------: |
 |Temps de chargement | Page d’accueil | 400ms | 4000ms |
 |                    | Scripting | 30ms | 700ms |
-| Audit Console Google Chrome | Performance | 93% | 46% |
-|                             | Accessibilité | 58% | 47% |
-|                             | Bonnes Pratiques | 88% | 69% |
-| Responsive |                                   | Oui | Non |
-| Poids de la Page |                             | 29ko | 1090ko |
+| Performance |  | 93% | 46% |
+| Accessibilité |  | 58% | 47% |
+| Bonnes Pratiques |  | 88% | 69% |
+| Responsive | | Oui | Non |
+| Poids de la Page | | 29ko | 1090ko |
 
 
 <br>
